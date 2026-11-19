@@ -59,14 +59,14 @@
 
         <div class="project-card" id="concept-drift">
           <img
-            src="{{ url_for('static', filename='images/concept-drift.png') }}"
+            src="{{ url_for('static', filename='images/concept-drift-preview.png') }}"
             alt="Concept Drift Detection in Data Streams">
         
           <div class="project-info">
             <h2>Concept Drift Detection in Data Streams</h2>
         
             <p
-              data-en="An ongoing York University graduate project on detecting distribution shifts in streaming data. I led the unsupervised experiments, evaluating the Discriminative Drift Detector (D3) and the Bayesian Nonparametric Detection Method (BNDM) on the Elec2 and PowerSupply datasets using Python and River. On PowerSupply, I obtained a D3 lift-per-drift score of 0.002344, close to the published benchmark of 0.002400."
+              data-en="An ongoing York University graduate project on detecting distribution shifts in streaming data. I led the unsupervised experiments, evaluating the Discriminative Drift Detector (D3) and the Bayesian Nonparametric Detection Method (BNDM) on the Elec2 and PowerSupply datasets using Python and River. On PowerSupply, I obtained a D3 lift-per-drift score of 0.002344, close to the published benchmark of 0.002400. Includes an interactive drift explorer for comparing simplified D3, PUDD, and BNDM detectors on synthetic, benchmark, and uploaded data streams, with visualizations of detector alarms and detection delays."
         
               data-tr="York Üniversitesi’nde yürüttüğümüz bu lisansüstü projede, veri akışlarındaki dağılım değişimlerini tespit etmeye yönelik yöntemleri inceliyoruz. Denetimsiz deneyleri ben yürüttüm ve Python ile River kullanarak D3 ve Bayesçi parametrik olmayan tespit yöntemi BNDM’yi Elec2 ve PowerSupply veri kümelerinde değerlendirdim. PowerSupply veri kümesinde D3 için 0.002344 lift-per-drift skoru elde ettim. Yayımlanan karşılaştırma skoru 0.002400’dü."
         
@@ -76,18 +76,18 @@
               Discriminative Drift Detector (D3) and the Bayesian Nonparametric Detection
               Method (BNDM) on the Elec2 and PowerSupply datasets using Python and River.
               On PowerSupply, I obtained a D3 lift-per-drift score of 0.002344, close to
-              the published benchmark of 0.002400.
+              the published benchmark of 0.002400. Includes an interactive drift explorer for comparing simplified D3, PUDD, and BNDM detectors on synthetic, benchmark, and uploaded data streams, with visualizations of detector alarms and detection delays.
             </p>
         
-            <a class="btn primary"
-              data-en="View Reproduction Notebook"
-              data-tr="Yeniden Üretim Not Defterini Görüntüle"
-              data-fa="مشاهدهٔ نوت‌بوک بازتولید"
-              href="https://colab.research.google.com/drive/1sSqtkSu3Tw5A8sWDej7oDMMBQCuQCSi5"
+            <a class="btn primary live-demo"
+              data-en="Open Drift Explorer"
+              data-tr="Drift Exploreri Aç"
+              data-fa="باز کردن دریفت اکسپلورر"  "
+              href="https://concept-drift-explorer.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               style="margin-bottom: 10px; display: inline-flex; align-items: center; gap: 8px;">
-              View Reproduction Notebook
+              Open Drift Explorer
             </a>
         
             <a class="btn primary"
