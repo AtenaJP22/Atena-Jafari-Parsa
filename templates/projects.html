@@ -54,8 +54,63 @@
       <div class="projects-grid">
         
 
-        <!-- Example Project Card -->
+        <!-- Project Cards -->
 
+        <div class="project-card" id="skin-lesion-fairness">
+          <img
+            src="{{ url_for('static', filename='images/skin-lesion-fairness-preview.png') }}"
+            alt="Skin lesion recall by skin tone before and after Group DRO">
+          <div class="project-info">
+            <h2
+              data-en="Fairness in Skin Lesion Classification"
+              data-tr="Deri Lezyonu Sınıflandırmasında Adalet"
+              data-fa="عدالت در طبقه‌بندی ضایعات پوستی">
+              Fairness in Skin Lesion Classification
+            </h2>
+        
+            <p
+              data-en="A York University graduate team project on fairness in skin lesion classification across skin tones. My contribution was implementing Group Distributionally Robust Optimization (Group DRO) in PyTorch and comparing grouping by skin tone alone with grouping by skin tone and lesion class on ResNet-18 and VGG-16 using Fitzpatrick17k-C. On the held-out test set, grouping by skin tone raised VGG-16’s malignant lesion recall for the darker skin group from 42.1% to 50.9% and narrowed the recall gap between lighter and darker skin groups from 12.7 to 5.5 percentage points."
+        
+              data-tr="York Üniversitesi’nde tamamlanan bu lisansüstü ekip projesi, farklı cilt tonlarında deri lezyonu sınıflandırmasının adaletini inceliyor. Projeye, PyTorch ile grup tabanlı dağılımsal sağlam optimizasyonu (Group DRO) uygulayarak katkıda bulundum. Fitzpatrick17k-C veri kümesinde ResNet-18 ve VGG-16 ile yalnızca cilt tonuna göre gruplandırmayı, cilt tonu ve lezyon sınıfına göre gruplandırmayla karşılaştırdım. Test kümesinde cilt tonuna göre gruplandırma, VGG-16’nın koyu cilt tonu grubunda kötü huylu lezyonları tespit etme oranını %42,1’den %50,9’a yükseltti. Açık ve koyu cilt tonu grupları arasındaki fark 12,7 yüzde puanından 5,5 yüzde puanına düştü."
+        
+              data-fa="این پروژهٔ تیمیِ در مقطع کارشناسی ارشد دانشگاه یورک به بررسی عدالت در طبقه‌بندی ضایعات پوستی در طیف‌های مختلف رنگ پوست می‌پردازد. سهم من پیاده‌سازی روش بهینه‌سازی مقاوم توزیعی گروهی (Group DRO) در PyTorch و مقایسهٔ گروه‌بندی بر اساس رنگ پوست با گروه‌بندی بر اساس رنگ پوست و کلاس ضایعه بود. این آزمایش‌ها با مدل‌های ResNet-18 و VGG-16 روی مجموعه‌دادهٔ Fitzpatrick17k-C انجام شدند. در مجموعهٔ آزمون، گروه‌بندی بر اساس رنگ پوست نرخ تشخیص ضایعات بدخیم در گروه پوست تیره‌تر را برای VGG-16 از ۴۲٫۱٪ به ۵۰٫۹٪ رساند و اختلاف این نرخ بین گروه‌های پوست روشن‌تر و تیره‌تر را از ۱۲٫۷ به ۵٫۵ واحد درصد کاهش داد.">
+              A York University graduate team project on fairness in skin lesion
+              classification across skin tones. My contribution was implementing Group
+              Distributionally Robust Optimization (Group DRO) in PyTorch and comparing
+              grouping by skin tone alone with grouping by skin tone and lesion class on
+              ResNet-18 and VGG-16 using Fitzpatrick17k-C. On the held-out test set,
+              grouping by skin tone raised VGG-16’s malignant lesion recall for the
+              darker skin group from 42.1% to 50.9% and narrowed the recall gap between
+              lighter and darker skin groups from 12.7 to 5.5 percentage points.
+            </p>
+        
+            <a class="btn primary"
+              data-en="<img src='{{ url_for('static', filename='images/github.png') }}' alt='' style='width:25px; height:25px;'> View Team Repository"
+              data-tr="<img src='{{ url_for('static', filename='images/github.png') }}' alt='' style='width:25px; height:25px;'> Ekip Deposunu Görüntüle"
+              data-fa="<img src='{{ url_for('static', filename='images/github.png') }}' alt='' style='width:25px; height:25px;'> مشاهدهٔ گیتهاب پروژه"
+              href="https://github.com/Jay-cen/EECS6320-SkinClassifier"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="margin-bottom: 10px; display: inline-flex; align-items: center; gap: 8px;">
+              <img src="{{ url_for('static', filename='images/github.png') }}"
+                alt="" style="width:25px; height:25px;">
+              View Team Repository
+            </a>
+        
+            <a class="btn primary"
+              data-en="<img src='{{ url_for('static', filename='images/PDF.png') }}' alt='' style='width:28px; height:28px;'> Read Group DRO Report"
+              data-tr="<img src='{{ url_for('static', filename='images/PDF.png') }}' alt='' style='width:28px; height:28px;'> Group DRO Raporunu Oku"
+              data-fa="<img src='{{ url_for('static', filename='images/PDF.png') }}' alt='' style='width:28px; height:28px;'> مطالعهٔ گزارش Group DRO"
+              href="{{ url_for('static', filename='reports/GroupDRO_Report.pdf') }}"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="margin-bottom: 10px; display: inline-flex; align-items: center; gap: 8px;">
+              <img src="{{ url_for('static', filename='images/PDF.png') }}"
+                alt="" style="width:28px; height:28px;">
+              Read Group DRO Report
+            </a>
+          </div>
+        </div>
 
         <div class="project-card" id="concept-drift">
           <img
